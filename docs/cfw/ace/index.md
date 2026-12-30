@@ -14,6 +14,7 @@ stops.
 | Page | What it covers |
 | --- | --- |
 | [Unit, lanes and hubs](configuration.md) | Every option of the ACE unit, and the lane, hub and head sections that set the filament path |
+| [ACE 2 Pro on the USB port](usb-port.md) | Wire a Waveshare USB-to-RS485 adapter for the left USB port |
 | [Commands](commands.md) | The `AFC_ACE_*` commands and the AFC commands that work with an ACE |
 | [Drying](drying.md) | The dryer, spool rotation, and the ACE's temperature and humidity on the dashboard |
 | [Multiplexing](multiplexing.md) | Several ACE slots feeding one head, with the filament swapped on a tool change |

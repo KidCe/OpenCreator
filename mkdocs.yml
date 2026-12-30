@@ -158,6 +158,7 @@ nav:
     - ACE Pro and ACE 2 Pro:
       - Overview: cfw/ace/index.md
       - Unit, lanes and hubs: cfw/ace/configuration.md
+      - ACE 2 Pro on the USB port: cfw/ace/usb-port.md
       - Commands: cfw/ace/commands.md
       - Drying: cfw/ace/drying.md
       - Multiplexing: cfw/ace/multiplexing.md
